@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aryansolanki0007.github.io/AryanSolanki-/sitemap.xml
